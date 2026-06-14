@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+distilbert_imdb/
+logs/
+*.pt
+*.bin
+*.safetensors
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
